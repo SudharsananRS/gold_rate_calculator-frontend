@@ -1,4 +1,4 @@
-const prefix = "";
+const prefix = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
 
 export async function fetchGoldPrices(range) {
   const q = new URLSearchParams({ range, currency: "INR" });
